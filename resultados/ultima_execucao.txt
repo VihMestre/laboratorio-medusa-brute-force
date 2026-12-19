@@ -1,0 +1,31 @@
+Laboratório local de autenticação
+FTP: 127.0.0.1:2121
+HTTP: http://127.0.0.1:8088/login
+
+[1] Teste FTP
+Tentativa 1: senha recusada
+Tentativa 2: senha recusada
+Tentativa 3: senha recusada
+Tentativa 4: acesso aceito
+Resultado FTP: credencial de laboratório identificada na tentativa 4.
+
+[2] Teste de formulário web
+Tentativa 1: senha recusada
+Tentativa 2: senha recusada
+Tentativa 3: senha recusada
+Tentativa 4: senha recusada
+Tentativa 5: acesso aceito
+Resultado Web: credencial de laboratório identificada na tentativa 5.
+
+[3] Enumeração de contas e password spraying - modelo SMB
+Contas identificadas: operador, suporte, backup, auditoria
+Senha testada: Welcome-2026!
+Contas correspondentes: suporte
+
+[4] Resumo
+FTP: concluído
+Web: concluído
+SMB: enumeração e spraying avaliados sobre conjunto local de contas de teste.
+Todos os endereços de rede usados pelos serviços FTP e HTTP ficaram restritos a 127.0.0.1.
+
+Arquivo salvo em: resultados/ultima_execucao.txt

@@ -1,0 +1,4 @@
+operador
+suporte
+backup
+auditoria
