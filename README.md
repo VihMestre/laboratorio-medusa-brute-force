@@ -77,7 +77,3 @@ A saída completa está em `resultados/ultima_execucao.txt`.
 ## Sobre o Medusa
 
 O Medusa é uma ferramenta modular de auditoria de autenticação. Os comandos de referência para FTP, formulário Web e SMB estão em `documentacao/medusa.md`. A execução registrada neste pacote foi feita pelo script Python; os comandos Medusa estão documentados para uso em uma instalação Kali com os módulos necessários.
-
-## Limites do laboratório
-
-O serviço FTP implementa somente os comandos necessários para o exercício de autenticação, e o formulário Web é uma aplicação mínima criada para o teste. O cenário SMB é um modelo local de contas e senhas, não um servidor Samba real. Isso deixa o exercício reproduzível sem expor serviços vulneráveis na rede.
